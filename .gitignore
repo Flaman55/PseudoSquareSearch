@@ -1,0 +1,24 @@
+# Only the files needed to state, reproduce and check the result are published.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/NOTICE
+!/FINAL_CHECK.md
+!/RUN_REPORT.md
+!/lakefile.toml
+!/lake-manifest.json
+!/lean-toolchain
+!/PseudoSquareSearch.lean
+!/PseudoSquareSearch/
+!/checks/
+!/search/
+/search/*
+!/search/drum11.c
+!/search/drum9.c
+!/search/make_run_report.py
+!/search/drum_progress.log
+!/search/drum_results.log
+!/search/drum_p379_w10000000000000000000000000_12300000000000000000000000.ckpt
+.lake/
+*.olean

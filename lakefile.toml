@@ -1,0 +1,11 @@
+name = "PseudoSquareSearch"
+version = "0.1.0"
+defaultTargets = ["PseudoSquareSearch"]
+
+[[lean_lib]]
+name = "PseudoSquareSearch"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.35.0"

@@ -1,0 +1,12 @@
+PseudoSquareSearch
+Copyright 2026 Artur Flamandzki
+
+Licensed under the Apache License, Version 2.0 (see the LICENSE file).
+
+The Lean formalization depends on Mathlib
+(https://github.com/leanprover-community/mathlib4), which is licensed under the
+Apache License, Version 2.0, and uses Mathlib only as a library.
+
+The candidate N0 = 12299505549823064272744801 was first published by A. Eastwood
+(https://github.com/AlexanderEastwood/psuedosquares). The bound L_379 > 10^25 on which the
+result relies is J. P. Sorenson's (arXiv:1001.3316).
