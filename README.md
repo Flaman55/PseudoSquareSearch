@@ -2,6 +2,9 @@
 
 Author: Artur Flamandzki.
 
+Paper: A. Flamandzki, *An independent exhaustive verification of L_379 = L_383 = L_389 =
+12299505549823064272744801*, Zenodo, 2026, https://doi.org/10.5281/zenodo.24659268
+
 The pseudosquare L_p is the least non-square N ≡ 1 (mod 8) that is a quadratic residue modulo
 every odd prime q ≤ p. Sorenson (2010, arXiv:1001.3316) showed L_379 > 10^25. In 2026
 A. Eastwood published the candidate
